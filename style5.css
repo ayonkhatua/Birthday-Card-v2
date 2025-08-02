@@ -1,0 +1,108 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.front-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.bday {
+  font-size: 30px;
+  font-family: 'Tahoma', sans-serif;
+  color: #fff;
+  animation: blink 1s infinite linear;
+}
+
+.toyou {
+  font-size: 22px;
+  font-family: 'Tahoma', sans-serif;
+  color: #fff;
+}
+
+.wrap-deco, .wrap-decoTwo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+}
+
+.decorations,
+.decorationsTwo,
+.decorationsThree {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 
+    0 0 10px #ff0,
+    10px 20px #f0f,
+    20px 10px #0ff,
+    30px 30px #0f0,
+    40px 20px #f00,
+    50px 40px #00f;
+}
+
+.decorationsTwo {
+  left: 20px;
+  top: 10px;
+}
+
+.decorationsThree {
+  left: 50px;
+  top: 50px;
+}
+
+.img {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.bdyboy {
+  width: 80px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.confetti {
+  width: 100px;
+  height: auto;
+}
+
+.inside-text {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.wishes {
+  margin: 10px;
+}
+
+.cat {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 80px;
+  z-index: 1;
+}
+
+.ballon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 80px;
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  z-index: 1;
+}
